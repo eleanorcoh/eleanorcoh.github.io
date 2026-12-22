@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chi On (Eleanor) Ho</title>
+  <meta name="description" content="Chi On (Eleanor) Ho: physics-based and data-driven modeling and optimization of energy systems. Stanford PhD.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+  <header>
+    <h1>Chi On (Eleanor) Ho</h1>
+    <p class="bio">Stanford PhD (defended 2026) with 6 years of Fortune 500 R&amp;D at Disney Research and ENGIE, working on physics-based and data-driven modeling and optimization of energy systems, from predicting building energy use to planning district energy infrastructure.</p>
+    <div class="links">
+      <a class="button" href="files/Resume_EleanorHo.pdf">Download CV (PDF)</a>
+      <a href="mailto:eleanorho1221@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/eleanor-ho-a02339b2">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=tHoSCvoAAAAJ">Google Scholar</a>
+    </div>
+  </header>
+
+  <section id="research">
+    <h2>Research</h2>
+
+    <article class="project">
+      <h3>Hybrid Physics-ML Model for Out-of-Distribution Cooling Load Prediction</h3>
+      <ul>
+        <li>Investigated the minimum physics input required for a hybrid physics-ML model to accurately predict building cooling load under out-of-distribution temperature setback conditions unseen during training.</li>
+        <li>Fed outputs from an uncalibrated EnergyPlus simulator as features into four downstream machine learning algorithms (linear regression, MLP, XGBoost, ResNet).</li>
+        <li>Finding: one simulated cooling load is the only physics input the hybrid model requires; it outperforms the 386-feature pure-ML baseline on out-of-distribution CV-RMSE for every algorithm, and meets ASHRAE 14 hourly thresholds (CV-RMSE ≤ 30%, NMBE ≤ 10%) for three of four algorithms, all four once two time-of-day features are added.</li>
+        <li>Finding: the uncalibrated simulator is worth ≈ 8 weeks of out-of-distribution training data.</li>
+      </ul>
+      <p class="meta">Energy and Buildings, 2027 · <a href="https://doi.org/10.1016/j.enbuild.2026.118512">paper</a></p>
+    </article>
+
+    <article class="project">
+      <h3>Multi-Scale Statistical Attribution of Building Energy Drivers via Time-Varying Graphical Lasso</h3>
+      <ul>
+        <li>Investigated what external drivers are conditionally dependent on building energy, and how those dependencies evolve across time, building type, and temporal scale.</li>
+        <li>Finding: the same data exposes different dominant drivers depending on block design: solar at the daily scale, traffic at sub-daily, temperature at the month-merged hourly scale.</li>
+        <li>Finding: each building shows distinct diurnal coupling patterns between external drivers and energy.</li>
+      </ul>
+      <p class="meta">Submitted 2026.</p>
+    </article>
+
+    <article class="project">
+      <h3>Multi-Temporal Empirical Investigation of Urban Form and Building Energy Use</h3>
+      <ul>
+        <li>Examined how urban form affects building energy consumption across hourly, daily, and monthly time scales.</li>
+        <li>Built regression models on utility smart meter data covering 170,000+ customers in Santa Clara County, using population density as the proxy for urban form and capturing non-linear relationships and interaction effects.</li>
+        <li>Finding: a slight increase in population density associates with up to 32% / 36% / 74% hourly energy reduction for single-family / multi-family / commercial buildings.</li>
+      </ul>
+      <p class="meta">Environment and Planning B, 2025 · <a href="https://doi.org/10.1177/23998083251364079">paper</a></p>
+    </article>
+  </section>
+
+  <section id="industry">
+    <h2>Industry R&amp;D</h2>
+
+    <div class="role">
+      <h3>ENGIE Lab China, Shanghai, China (2018–2021)</h3>
+      <div class="meta">Associate Research Scientist (2019–2021) · Research Associate (2018–2019)</div>
+      <ul>
+        <li>Developed algorithms that generate and evaluate thousands of district cooling site selection and network planning alternatives, shortening one design iteration from 1–2 weeks to seconds. Applied to a greenfield development of six district cooling systems; achieved 15% saving in capital cost.</li>
+        <li>Automated district cooling design and operation simulation for a greenfield development, optimizing the phased installation of baseload chillers, dual-duty chillers, and ice storage across ramp-up years.</li>
+        <li>Developed a genetic algorithm to jointly minimize CAPEX and OPEX; achieved 10% saving in life cycle cost.</li>
+        <li>Built a decision-support platform that screens an entire city for district cooling potential using only public data, replacing weeks-long manual feasibility surveys.</li>
+      </ul>
+    </div>
+
+    <div class="role">
+      <h3>Disney Research China, Shanghai, China (2014–2017)</h3>
+      <div class="meta">Research Associate (2015–2017) · Research Intern (2014–2015)</div>
+      <ul>
+        <li>Built an automated design optimization pipeline in ModelCenter that chained the full loop into one optimization: geometry generation (Rhino Python), structural analysis (SAP2000), and detailing (Tekla).</li>
+        <li>Developed deterministic and stochastic algorithms to optimize the grouping and scheduling of prefabricated parts.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+
+    <h4>Peer-reviewed journal articles</h4>
+    <ol class="pubs">
+      <li><strong>Ho, C. O.</strong>, &amp; Jain, R. K. (2027). "How much physics is enough? A minimum-input hybrid model with uncalibrated EnergyPlus for out-of-distribution cooling load prediction: A case study of temperature setbacks in a multi-zone campus building." Energy and Buildings, 375: 118512. <a href="https://doi.org/10.1016/j.enbuild.2026.118512">DOI: 10.1016/j.enbuild.2026.118512</a></li>
+      <li><strong>Ho, C. O.</strong>, Miotti, M., &amp; Jain, R. K. (2025). "Building Energy Consumption and Urban Form: A Multi-Temporal Empirical Investigation." Environment and Planning B: Urban Analytics and City Science. <a href="https://doi.org/10.1177/23998083251364079">DOI: 10.1177/23998083251364079</a></li>
+      <li>Naeem, A., <strong>Ho, C. O.</strong>, et al. (2025). "EnergyPlus as a Computational Engine for Commercial Building Operational Digital Twins." Energy and Buildings. <a href="https://doi.org/10.1016/j.enbuild.2024.115257">DOI: 10.1016/j.enbuild.2024.115257</a></li>
+      <li>Su, L., Nie, T., <strong>Ho, C. O.</strong>, et al. (2022). "Optimizing Pipe Network Design and Central Plant Positioning of District Heating and Cooling System: A Graph-Based Multi-Objective Genetic Algorithm Approach." Applied Energy, 325: 119844. <a href="https://doi.org/10.1016/j.apenergy.2022.119844">DOI: 10.1016/j.apenergy.2022.119844</a></li>
+      <li><strong>Ho, C. O.</strong>, Nie, T., Su, L., et al. (2021). "Graph-Based Algorithmic Design and Decision-Making Framework for District Heating and Cooling Plant Positioning and Network Planning." Advanced Engineering Informatics, 50: 101420. <a href="https://doi.org/10.1016/j.aei.2021.101420">DOI: 10.1016/j.aei.2021.101420</a></li>
+      <li>Song, Y. J., <strong>Ho, C. O.</strong>, &amp; Qing, Z. F. (2014). "A Study of New Deployable Structure." Advanced Materials Research, 1049–1050: 1083–1089. <a href="https://doi.org/10.4028/www.scientific.net/amr.1049-1050.1083">DOI: 10.4028/www.scientific.net/amr.1049-1050.1083</a></li>
+    </ol>
+
+    <h4>Peer-reviewed conference papers</h4>
+    <ol class="pubs" start="7">
+      <li><strong>Ho, C. O.</strong>, Miotti, M., &amp; Jain, R. K. (2024). "Exploring the Empirical Relationship between Urban Form and Building Energy Use." ASCE Computing in Civil Engineering. <a href="https://doi.org/10.1061/9780784485248.114">DOI: 10.1061/9780784485248.114</a></li>
+      <li><strong>Ho, C. O.</strong>, et al. (2019). "A Framework for Simultaneous Optimization of CAPEX and OPEX during Design, Ramp-up and Operations for District Energy Systems." ICAE 2019, Västerås, Sweden.</li>
+      <li>Zheng, H., <strong>Ho, E.</strong>, Yang, Z., Pfaender, F., &amp; Schwegler, B. (2019). "Data-Driven Calculation of Boundaries and Potentials for District Heating and Cooling Systems." APSA 2019, Seoul, South Korea.</li>
+    </ol>
+
+    <h4>Peer-reviewed extended abstract</h4>
+    <ol class="pubs" start="10">
+      <li><strong>Ho, C. O.</strong>, Nie, T., Su, L., Yang, Z., &amp; Schwegler, B. (2021). "Data-Driven City-Scale Estimation of Potentials and Boundaries for District Cooling Systems." Extended abstract, CUPUM 2021, Helsinki, Finland.</li>
+    </ol>
+
+    <h4>Manuscript under review</h4>
+    <ul class="plain">
+      <li><strong>Ho, C. O.</strong>, &amp; Jain, R. K. "What drives building electricity use? A multi-scale estimate of the conditional dependence using the time-varying graphical lasso." Submitted 2026.</li>
+    </ul>
+
+    <h4>Patents</h4>
+    <ul class="plain">
+      <li>Zheng, H., Nie, T., <strong>Ho, C. O.</strong>, Su, L., Yang, Z., &amp; Schwegler, B. "Regional Energy System Potential Evaluation Method and System for Implementing Same." Chinese Patent CN111968005B (granted 2023). Assignee: ENGIE.</li>
+    </ul>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <ul class="plain">
+      <li>PhD in Civil &amp; Environmental Engineering, PhD Minor in Computer Science, Stanford University, CA (2022–2026)</li>
+      <li>MS in Civil &amp; Environmental Engineering, Stanford University, CA (2021–2024)</li>
+      <li>BE in Civil Engineering, Tongji University, Shanghai, China (2011–2015)</li>
+    </ul>
+  </section>
+
+  <footer>© 2026 Chi On (Eleanor) Ho</footer>
+
+</main>
+</body>
+</html>
